@@ -1,0 +1,131 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  text-decoration: none;
+  list-style: none;
+  color:aliceblue;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+body {
+  background-image:linear-gradient(to right, #000000, #272626);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+.container{
+  background-color:rgba(255, 255, 255, 0.1);
+  height: 100vh;
+  height: 90%;
+  width: 90%;
+  border-radius: 10px;
+  overflow: hidden;
+  
+  
+}
+header{
+  
+  height: 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 5px;
+
+}
+#nav{
+ 
+  display: flex;
+  justify-content: space-between;
+  width: 60%;
+}
+.content{
+  
+  height: 90%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0px 20px;
+  gap: 10px;
+}
+.right{
+  
+  height: 80%;
+  
+  display:flex;
+  align-items: center;
+  justify-content: end;
+  padding-right: 20px;
+}
+
+
+.left{
+  
+  height: 40%;
+  
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  
+}
+.image{
+  width: 90%;
+  height: auto;
+
+}
+.text{
+  width: 50%;
+}
+li:{
+  color:antiquewhite
+}
+li{
+  cursor: pointer;
+}
+li:hover{
+  color:red;
+}
+.mybutton{
+  background: transparent;
+  border:red 2px solid;
+  padding: 8px 25 px;
+  font-size: 36px;
+  text-transform: uppercase;
+  border-radius: 5px;
+  
+}
+.mybutton:hover{
+  background-color: rgb(253, 130, 130);
+  border: red solid 3px;
+  transform: scale(1.1);
+}
+span{
+  color:red
+}
+@media only screen and (max-width: 600px) {
+  header{
+    flex-direction: column;
+    align-items: center;
+  }
+  .content{
+    flex-direction: column;
+  }
+  .image{
+    transform: scale(0.9);
+  
+  }
+  .text{
+    transform: scale(0.9);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
+
+  .text p{
+    display: none;
+  }
+}
+  
